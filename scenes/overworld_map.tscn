@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bqm8vx7y3xfh8"]
+
+[ext_resource type="Script" uid="uid://pxeh330hdwt" path="res://scenes/overworld_map.gd" id="1_o0w0o"]
+[ext_resource type="Texture2D" uid="uid://ny204iw83t7p" path="res://assets/Ships/ship_0009_c.png" id="2_x6f5y"]
+
+[node name="OverworldMap" type="Node2D"]
+script = ExtResource("1_o0w0o")
+
+[node name="PathsContainer" type="Node2D" parent="."]
+
+[node name="NodesContainer" type="Node2D" parent="."]
+
+[node name="PlayerShip" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_x6f5y")

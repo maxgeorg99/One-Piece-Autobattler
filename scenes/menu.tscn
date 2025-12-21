@@ -1,0 +1,140 @@
+[gd_scene load_steps=7 format=3 uid="uid://b4vjlt3nhijxr"]
+
+[ext_resource type="Script" uid="uid://cveepukpl7644" path="res://scenes/menu.gd" id="1_menu"]
+[ext_resource type="Texture2D" uid="uid://dobl2uhvct5jm" path="res://assets/Ships/ship_0013_t2.png" id="2_ship1"]
+[ext_resource type="Texture2D" uid="uid://hbw2uv1vky6u" path="res://assets/Ships/ship_0023_t2.png" id="3_ship2"]
+[ext_resource type="Texture2D" uid="uid://4cgxsflajsin" path="res://assets/Ships/ship_0034_t2.png" id="4_ship3"]
+[ext_resource type="Texture2D" uid="uid://coxxwkbuml13l" path="res://assets/Ships/ship_0024_t2.png" id="5_ship4"]
+[ext_resource type="Texture2D" uid="uid://dhftfaj6e21aa" path="res://assets/Ships/ship_0017_t2.png" id="6_ship5"]
+
+[node name="Menu" type="Node2D"]
+script = ExtResource("1_menu")
+
+[node name="Background" type="ColorRect" parent="."]
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.101961, 0.301961, 0.4, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="NameInput" type="LineEdit" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(400, 50)
+layout_mode = 2
+placeholder_text = "Enter your pirate name..."
+alignment = 1
+max_length = 20
+
+[node name="ShipLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Choose Your Ship:"
+horizontal_alignment = 1
+
+[node name="ShipSelector" type="HBoxContainer" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Ship0" type="VBoxContainer" parent="CenterContainer/VBoxContainer/ShipSelector"]
+layout_mode = 2
+
+[node name="Button" type="TextureButton" parent="CenterContainer/VBoxContainer/ShipSelector/Ship0"]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("2_ship1")
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/ShipSelector/Ship0"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Thousand Sunny"
+horizontal_alignment = 1
+
+[node name="Ship1" type="VBoxContainer" parent="CenterContainer/VBoxContainer/ShipSelector"]
+layout_mode = 2
+
+[node name="Button" type="TextureButton" parent="CenterContainer/VBoxContainer/ShipSelector/Ship1"]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("3_ship2")
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/ShipSelector/Ship1"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Garp's Battleship"
+horizontal_alignment = 1
+
+[node name="Ship2" type="VBoxContainer" parent="CenterContainer/VBoxContainer/ShipSelector"]
+layout_mode = 2
+
+[node name="Button" type="TextureButton" parent="CenterContainer/VBoxContainer/ShipSelector/Ship2"]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("4_ship3")
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/ShipSelector/Ship2"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Saber of Xebec"
+horizontal_alignment = 1
+
+[node name="Ship3" type="VBoxContainer" parent="CenterContainer/VBoxContainer/ShipSelector"]
+layout_mode = 2
+
+[node name="Button" type="TextureButton" parent="CenterContainer/VBoxContainer/ShipSelector/Ship3"]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("5_ship4")
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/ShipSelector/Ship3"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Polar Tang"
+horizontal_alignment = 1
+
+[node name="Ship4" type="VBoxContainer" parent="CenterContainer/VBoxContainer/ShipSelector"]
+layout_mode = 2
+
+[node name="Button" type="TextureButton" parent="CenterContainer/VBoxContainer/ShipSelector/Ship4"]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("6_ship5")
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/ShipSelector/Ship4"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Red Force"
+horizontal_alignment = 1
+
+[node name="JoinButton" type="Button" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(200, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 24
+text = "Set Sail!"
+
+[node name="ErrorLabel" type="Label" parent="."]
+visible = false
+offset_left = 760.0
+offset_top = 900.0
+offset_right = 1160.0
+offset_bottom = 940.0
+theme_override_colors/font_color = Color(1, 0.2, 0.2, 1)
+theme_override_font_sizes/font_size = 20
+text = "Error message here"
+horizontal_alignment = 1
+vertical_alignment = 1

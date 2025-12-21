@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3 uid="uid://c5vx7y3xfh8mn"]
+
+[ext_resource type="Script" path="res://scenes/map_node.gd" id="1_mapnode"]
+
+[node name="MapNode" type="Node2D"]
+script = ExtResource("1_mapnode")
+
+[node name="IslandSprite" type="Sprite2D" parent="."]
+scale = Vector2(0.3, 0.3)
+
+[node name="ShipSprite" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-40, 0)
+scale = Vector2(0.4, 0.4)
+
+[node name="Label" type="Label" parent="."]
+offset_left = -50.0
+offset_top = 30.0
+offset_right = 50.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 12
+text = "Island"
+horizontal_alignment = 1
+vertical_alignment = 1
